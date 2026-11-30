@@ -632,7 +632,8 @@
     "movie:1595124": "2026-11-30T10:39:50.191Z",
     "movie:1117898": "2026-11-30T10:42:37.295Z",
     "tv:94997": "2026-11-30T10:44:48.292Z",
-    "movie:617126": "2026-11-30T10:52:19.503Z"
+    "movie:617126": "2026-11-30T10:52:19.503Z",
+    "movie:61979": "2026-11-30T10:52:24.254Z"
   },
   "play": {
     "movie:414906": "shashati3bot",
@@ -1221,6 +1222,7 @@
     "movie:1595124": "shashati3bot",
     "movie:1117898": "shashati3bot",
     "tv:94997": "shashati3bot",
-    "movie:617126": "shashati3bot"
+    "movie:617126": "shashati3bot",
+    "movie:61979": "shashati3bot"
   }
 }
